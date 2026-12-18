@@ -46,7 +46,7 @@
 拒绝任何一项，其余功能照常可用。没有定位时只是停止飞行记录，你依然可以手动输入坐标添加场地。
 
 ### 保留期限与你的权利
-- 飞行日志与场地一直留在本机，直到你删除它们或卸载 App。App 内「数据与隐私 › 删除所有飞行记录」会立即、永久地清除全部飞行场次、航迹与逐秒日志。
+- 飞行日志与场地一直留在本机，直到你删除它们或卸载 App。
 - 卸载 ThermalCast 会清除全部本机数据。
 - 系统备份可能会把本机数据库复制进你自己的存储空间 —— iOS 是 iCloud 或电脑备份，Android 是系统备份（Google）。这些备份由 Apple 或 Google 管理，我们无法读取。
 - 你可以随时在系统设置中撤回任何权限。
@@ -170,7 +170,7 @@ ThermalCast 不面向 13 歲以下兒童，我們也不會有意收集他們的�
 Declining any of them leaves the rest of the app working. Without location only flight recording stops, and you can still add a site by typing its coordinates.
 
 ### Retention and your rights
-- Flight logs and sites stay on this device until you delete them or uninstall the app. The Data & privacy screen › Delete all flight records clears every session, track and per-second log immediately and permanently.
+- Flight logs and sites stay on this device until you delete them or uninstall the app.
 - Uninstalling ThermalCast erases all local data.
 - A system backup may copy this local database into your own storage — iCloud or a computer backup on iOS, Android system backup (Google) on Android. Those backups are managed by Apple or Google and we cannot read them.
 - You can withdraw any permission at any time in system Settings.
